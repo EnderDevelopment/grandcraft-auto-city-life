@@ -1,0 +1,28 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "City Life",
+    "description": "Open-world city gameplay: 50 missions, property ownership and a custom HUD with a mini-map.",
+    "uuid": "uuid-placeholder",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 26, 40]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "uuid-placeholder",
+      "version": [1, 0, 0]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "entry": "scripts/main.js",
+      "uuid": "uuid-placeholder",
+      "version": "1.0.0",
+      "dependencies": [
+        { "module_name": "@minecraft/server", "version": "2.9.0" },
+        { "module_name": "@minecraft/server-ui", "version": "2.0.0" }
+      ]
+    }
+  ]
+}
